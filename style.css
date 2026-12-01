@@ -32,7 +32,12 @@ body{
 
 .linetop{
     border: solid 0.5px #d6d5cd;
-    width: 100%;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
 
 }
 
